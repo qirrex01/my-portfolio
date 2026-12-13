@@ -16,3 +16,4 @@ counterButton.addEventListener("click", function () {
     clickCount += 1;
     console.log("Количество кликов: " + clickCount);
 });
+console.log("Git настроен!");
