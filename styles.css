@@ -1,0 +1,93 @@
+/* ===== Базовые стили (из лекции) ===== */
+body {background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;}
+
+h1, h2 {color: #333;
+    text-align: center;}
+
+p {color: #555;
+    padding: 10px;}
+
+/* ===== ДОМАШНЕЕ ЗАДАНИЕ №1: фоновое изображение на главной ===== */
+/* Применяем только к body страницы index через класс .home-page */
+body.home-page {background-image: url("images/background.webp");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;}
+
+/* ===== ДОМАШНЕЕ ЗАДАНИЕ №2: заголовок с тенью ===== */
+h1 {text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);}
+
+/* ===== ДОМАШНЕЕ ЗАДАНИЕ №3: скруглённые углы у всех картинок ===== */
+img {border-radius: 12px;
+    display: block;
+    margin: 10px auto;}
+
+/* ===== Дополнительно: навигация и оформление ===== */
+nav {text-align: center;
+    margin-bottom: 20px;}
+
+nav a {color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;}
+
+nav a:hover {color: #0056b3;
+    text-decoration: underline;}
+
+/* Стилизация кнопки (из лекции) */
+button,
+input[type="submit"] {background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;}
+
+button:hover,
+input[type="submit"]:hover {background-color: #0056b3;}
+
+/* Оформление статей-проектов */
+article {background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);}
+
+/* Подвал */
+footer {text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 14px;}
+
+/* ===== ОБВОДКА ТЕКСТА (только на главной) ===== */
+body.home-page h1,
+body.home-page h2,
+body.home-page p,
+body.home-page li,
+body.home-page a,
+body.home-page label,
+body.home-page footer {color: white;
+    text-shadow:
+            -1px -1px 0 #000,
+            1px -1px 0 #000,
+            -1px  1px 0 #000,
+            1px  1px 0 #000,
+            0    0   4px #000;}
+/* Центрируем контент на главной странице */
+body.home-page main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Делаем списки чуть аккуратнее */
+body.home-page ul,
+body.home-page ol {
+    display: table;
+    margin: 0 auto;
+    text-align: left;
+    padding-left: 20px;
+}
